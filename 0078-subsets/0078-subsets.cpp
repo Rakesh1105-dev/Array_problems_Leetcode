@@ -1,6 +1,6 @@
 class Solution {
 public:
- void subset(vector<int>& arr,int index,int n, vector<vector<int> >&ans,vector<int>temp){
+ void subset(vector<int>& arr,int index,int n, vector<vector<int> >&ans,vector<int> temp){
     //base condition:-
     if(index==n){
         ans.push_back(temp);
